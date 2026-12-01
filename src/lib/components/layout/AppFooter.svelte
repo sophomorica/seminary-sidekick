@@ -54,6 +54,11 @@
 					© {COPYRIGHT_YEAR}
 					{SITE_NAME}. Built for seminary students everywhere.
 				</p>
+				<p class="max-w-xl text-body-sm text-on-surface-variant">
+					Scripture text is from public-domain editions. Seminary Sidekick is an
+					independent study tool and is not affiliated with, endorsed by, or sponsored by
+					The Church of Jesus Christ of Latter-day Saints.
+				</p>
 				<p class="text-body-sm text-on-surface-variant">
 					<a
 						href={STUDIO_CREDIT.href}

@@ -49,9 +49,8 @@
 	<!-- TODO(owner): refine voice -->
 	<p class="mb-6 font-serif text-[1.125rem] leading-[1.75] text-on-surface">
 		Seminary Sidekick exists to make the 100 doctrinal mastery scriptures stick — not as a
-		chore, but as a focused, reverent, satisfying daily habit. The doctrinal mastery program is
-		a real gift from the Church Educational System, and the scriptures inside it are some of the
-		most important verses a teenager will ever carry with them. They deserve a study tool that
+		chore, but as a focused, reverent, satisfying daily habit. These are some of the most
+		important verses a teenager will ever carry with them. They deserve a study tool that
 		respects that weight while still being genuinely fun to open.
 	</p>
 	<!-- TODO(owner): refine voice -->
