@@ -47,5 +47,11 @@ test.describe('Terms of Use', () => {
 		for (const pattern of requiredH2s) {
 			await expect(page.getByRole('heading', { level: 2, name: pattern })).toBeVisible();
 		}
+
+		// Body copy and the site footer both carry the disclaimer.
+		await expect(
+			page.getByText(/not affiliated with, endorsed by, or sponsored by/i)
+		).toHaveCount(2);
+		await expect(page.getByText(/Last updated December 1, 2026/i)).toBeVisible();
 	});
 });
