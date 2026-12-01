@@ -4,7 +4,7 @@ uvicorn==0.54.0
 starlette==1.10.0
 
 # GraphQL
-strawberry-graphql[fastapi]>=0.200.0
+strawberry-graphql[fastapi]>=0.341.3
 
 # Database
 SQLAlchemy==1.4.54
