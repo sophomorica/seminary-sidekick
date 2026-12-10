@@ -6,10 +6,10 @@
   No Facebook. No catalog dump. No fake testimonials. No Saved tab.
 -->
 <script lang="ts">
-	import GrabberCard from '$lib/components/teachers/GrabberCard.svelte';
-	import MixerTabs from '$lib/components/teachers/MixerTabs.svelte';
-	import MorningBeats from '$lib/components/teachers/MorningBeats.svelte';
-	import { SITE_NAME, SITE_URL } from '$lib/config/site';
+	import GrabberCard from '#lib/components/teachers/GrabberCard.svelte';
+	import MixerTabs from '#lib/components/teachers/MixerTabs.svelte';
+	import MorningBeats from '#lib/components/teachers/MorningBeats.svelte';
+	import { SITE_NAME, SITE_URL } from '#lib/config/site.ts';
 	import {
 		GRABBERS,
 		MIXER_FRAMING,
@@ -18,7 +18,7 @@
 		TODAY,
 		grabberFor,
 		parseMixerView
-	} from '$lib/teachers/mixer';
+	} from '#lib/teachers/mixer.ts';
 	import { page } from '$app/state';
 
 	let { data } = $props();

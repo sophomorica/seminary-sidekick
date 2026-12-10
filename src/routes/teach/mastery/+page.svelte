@@ -4,8 +4,8 @@
   Original summaries only; no downloads, no other products.
 -->
 <script lang="ts">
-	import IdeaCard from '$lib/components/teach/IdeaCard.svelte';
-	import { SITE_NAME, SITE_URL } from '$lib/config/site';
+	import IdeaCard from '#lib/components/teach/IdeaCard.svelte';
+	import { SITE_NAME, SITE_URL } from '#lib/config/site.ts';
 
 	let { data } = $props();
 

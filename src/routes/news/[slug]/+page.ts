@@ -1,5 +1,5 @@
 import { error } from '@sveltejs/kit';
-import { loadPost } from '$lib/content/loadPosts';
+import { loadPost } from '#lib/content/loadPosts.ts';
 import type { PageLoad } from './$types';
 
 /**

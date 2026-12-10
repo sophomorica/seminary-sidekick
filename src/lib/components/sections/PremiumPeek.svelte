@@ -25,7 +25,7 @@
   Composition into the homepage happens in TASK-C-100.
 -->
 <script lang="ts">
-	import { Button } from '$lib/components/ui/button';
+	import { Button } from '#lib/components/ui/button/index.ts';
 	import {
 		ArrowRight,
 		Sparkles,
@@ -34,7 +34,7 @@
 		MessageCircleQuestion,
 		BookOpen
 	} from 'lucide-svelte';
-	import { reveal } from '$lib/actions';
+	import { reveal } from '#lib/actions/index.ts';
 
 	type Feature = {
 		icon: typeof Sun;

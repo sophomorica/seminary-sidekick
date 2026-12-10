@@ -1,7 +1,7 @@
 import type { Config } from '@sveltejs/adapter-vercel';
 import { error } from '@sveltejs/kit';
-import { DOCTRINAL_MASTERY_GUIDE } from '$lib/config/guides';
-import { getRemotePost } from '$lib/server/posts';
+import { DOCTRINAL_MASTERY_GUIDE } from '#lib/config/guides.ts';
+import { getRemotePost } from '#lib/server/posts.ts';
 import type { PageServerLoad } from './$types';
 
 export const prerender = false;

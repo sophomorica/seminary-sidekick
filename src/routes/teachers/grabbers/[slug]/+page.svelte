@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { Button } from '$lib/components/ui/button';
-	import { SITE_NAME, SITE_URL } from '$lib/config/site';
-	import { MIXER_FRAMING, SEMINARY_YEAR_LABEL } from '$lib/teachers/mixer';
+	import { Button } from '#lib/components/ui/button/index.ts';
+	import { SITE_NAME, SITE_URL } from '#lib/config/site.ts';
+	import { MIXER_FRAMING, SEMINARY_YEAR_LABEL } from '#lib/teachers/mixer.ts';
 	import { ArrowLeft, Printer } from 'lucide-svelte';
 
 	let { data } = $props();

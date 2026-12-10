@@ -1,6 +1,6 @@
 import type { Config } from '@sveltejs/adapter-vercel';
-import { loadPost } from '$lib/content/loadPosts';
-import { getRemotePost } from '$lib/server/posts';
+import { loadPost } from '#lib/content/loadPosts.ts';
+import { getRemotePost } from '#lib/server/posts.ts';
 import type { PageServerLoad } from './$types';
 
 export const prerender = false;

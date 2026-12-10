@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Crown, Medal, Trophy } from 'lucide-svelte';
-	import type { GroupPlayPlayer } from '$lib/services/groupPlay';
+	import type { GroupPlayPlayer } from '#lib/services/groupPlay.ts';
 	import PostGameAppCta from './PostGameAppCta.svelte';
 
 	type Props = {

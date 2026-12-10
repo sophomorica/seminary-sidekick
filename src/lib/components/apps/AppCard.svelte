@@ -25,7 +25,7 @@
 -->
 <script lang="ts">
 	import { ArrowRight, type Icon } from 'lucide-svelte';
-	import StoreButtons from '$lib/components/brand/StoreButtons.svelte';
+	import StoreButtons from '#lib/components/brand/StoreButtons.svelte';
 
 	let {
 		title,

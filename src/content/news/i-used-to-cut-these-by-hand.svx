@@ -8,7 +8,7 @@ author: 'Patrick'
 ---
 
 <script lang="ts">
-	import { Button } from '$lib/components/ui/button';
+	import { Button } from '#lib/components/ui/button/index.ts';
 </script>
 
 I'm really excited. I've been working hard on an analog version of Scripture Builder for doctrinal mastery — and right now you can find it here:

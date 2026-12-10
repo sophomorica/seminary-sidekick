@@ -4,8 +4,8 @@
   Shows both store links. Not in the sitemap; noindex.
 -->
 <script lang="ts">
-	import { SITE_NAME } from '$lib/config/site';
-	import StoreButtons from '$lib/components/brand/StoreButtons.svelte';
+	import { SITE_NAME } from '#lib/config/site.ts';
+	import StoreButtons from '#lib/components/brand/StoreButtons.svelte';
 </script>
 
 <svelte:head>

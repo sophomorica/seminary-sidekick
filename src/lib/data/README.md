@@ -70,8 +70,8 @@ Then regenerate.
 
 ```svelte
 <script lang="ts">
-	import { ALL_SCRIPTURES, getScripture, pickRandomScriptures } from '$lib/data/scriptures';
-	import { BOOK_META } from '$lib/data/types';
+	import { ALL_SCRIPTURES, getScripture, pickRandomScriptures } from '#lib/data/scriptures.ts';
+	import { BOOK_META } from '#lib/data/types.ts';
 
 	const five = pickRandomScriptures(5);
 	const passage = getScripture('42');

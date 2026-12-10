@@ -4,9 +4,9 @@
   No downloads, no "free file" badges (not verified), no other products.
 -->
 <script lang="ts">
-	import IdeaCard from '$lib/components/teach/IdeaCard.svelte';
-	import { SITE_NAME, SITE_URL } from '$lib/config/site';
-	import { CATEGORY_LABELS, COURSE_LABELS } from '$lib/teach/ideas';
+	import IdeaCard from '#lib/components/teach/IdeaCard.svelte';
+	import { SITE_NAME, SITE_URL } from '#lib/config/site.ts';
+	import { CATEGORY_LABELS, COURSE_LABELS } from '#lib/teach/ideas.ts';
 
 	let { data } = $props();
 

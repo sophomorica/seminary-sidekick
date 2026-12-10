@@ -1,6 +1,6 @@
 <script lang="ts">
-	import PostCard from '$lib/components/news/PostCard.svelte';
-	import { SITE_NAME, SITE_URL } from '$lib/config/site';
+	import PostCard from '#lib/components/news/PostCard.svelte';
+	import { SITE_NAME, SITE_URL } from '#lib/config/site.ts';
 
 	let { data } = $props();
 	const posts = $derived(data.posts);

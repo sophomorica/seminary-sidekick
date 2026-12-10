@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { FOOTER_NAV } from '$lib/config/nav';
-	import { SITE_NAME, COPYRIGHT_YEAR, SOCIAL_LINKS, STUDIO_CREDIT } from '$lib/config/site';
-	import Logo from '$lib/components/brand/Logo.svelte';
-	import StoreButtons from '$lib/components/brand/StoreButtons.svelte';
+	import { FOOTER_NAV } from '#lib/config/nav.ts';
+	import { SITE_NAME, COPYRIGHT_YEAR, SOCIAL_LINKS, STUDIO_CREDIT } from '#lib/config/site.ts';
+	import Logo from '#lib/components/brand/Logo.svelte';
+	import StoreButtons from '#lib/components/brand/StoreButtons.svelte';
 	import { Twitter, Instagram, Facebook, Youtube } from 'lucide-svelte';
 </script>
 

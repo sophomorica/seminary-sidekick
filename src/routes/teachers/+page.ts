@@ -1,4 +1,4 @@
-import { loadPost } from '$lib/content/loadPosts';
+import { loadPost } from '#lib/content/loadPosts.ts';
 import type { PageLoad } from './$types';
 
 /** Request-time so a shared `?view=today` or `?view=week` link renders that tab, not Mix. */

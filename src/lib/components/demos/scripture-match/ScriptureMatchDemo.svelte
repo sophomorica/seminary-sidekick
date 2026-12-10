@@ -19,11 +19,11 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { Check, X, Sparkles } from 'lucide-svelte';
-	import { pickRandomScriptures } from '$lib/data/scriptures';
-	import { BOOK_META } from '$lib/data/types';
-	import type { Scripture } from '$lib/data/types';
-	import StoreButtons from '$lib/components/brand/StoreButtons.svelte';
-	import { cn } from '$lib/utils';
+	import { pickRandomScriptures } from '#lib/data/scriptures.ts';
+	import { BOOK_META } from '#lib/data/types.ts';
+	import type { Scripture } from '#lib/data/types.ts';
+	import StoreButtons from '#lib/components/brand/StoreButtons.svelte';
+	import { cn } from '#lib/utils.ts';
 
 	let { placement }: { placement: string } = $props();
 

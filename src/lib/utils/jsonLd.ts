@@ -8,12 +8,12 @@
  * of the long tail. Conservative beats clever for SEO payloads.
  *
  * Usage:
- *   import { softwareApplication, article } from '$lib/utils/jsonLd';
+ *   import { softwareApplication, article } from '#lib/utils/jsonLd.ts';
  *   <Seo jsonLd={[softwareApplication(), webSite()]} ... />
  */
 
-import { SITE_NAME, SITE_URL, TAGLINE, DEFAULT_OG_IMAGE, CONTACT_EMAIL } from '$lib/config/site';
-import { ANDROID_AVAILABLE, ANDROID_URL, IOS_AVAILABLE, IOS_URL } from '$lib/config/store';
+import { SITE_NAME, SITE_URL, TAGLINE, DEFAULT_OG_IMAGE, CONTACT_EMAIL } from '#lib/config/site.ts';
+import { ANDROID_AVAILABLE, ANDROID_URL, IOS_AVAILABLE, IOS_URL } from '#lib/config/store.ts';
 
 /**
  * Generic JSON-LD payload shape. We stay loose with `unknown`

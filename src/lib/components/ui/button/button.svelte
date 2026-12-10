@@ -1,6 +1,6 @@
 <script lang="ts" module>
 	import { type VariantProps } from 'tailwind-variants';
-	import { tv } from '$lib/utils';
+	import { tv } from '#lib/utils.ts';
 	import type { HTMLAnchorAttributes, HTMLButtonAttributes } from 'svelte/elements';
 
 	/**
@@ -73,7 +73,7 @@
 </script>
 
 <script lang="ts">
-	import { cn } from '$lib/utils';
+	import { cn } from '#lib/utils.ts';
 
 	let {
 		class: className,
