@@ -1,11 +1,11 @@
-import { getScripture } from '$lib/data/scriptures';
-import type { Scripture } from '$lib/data/types';
+import { getScripture } from '#lib/data/scriptures.ts';
+import type { Scripture } from '#lib/data/types.ts';
 import type {
 	GroupPlayPlayer,
 	GroupSbChunkDifficulty,
 	GroupSbConfig,
 	GroupSbFinish
-} from '$lib/services/groupPlay';
+} from '#lib/services/groupPlay.ts';
 
 export const DNF_MISTAKE_COUNT = -1;
 export const INTERMEDIATE_DISTRACTOR_COUNT = 3;

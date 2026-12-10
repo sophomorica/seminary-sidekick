@@ -6,8 +6,8 @@
   as a permanent direct link for sharing and SEO.
 -->
 <script lang="ts">
-	import ScriptureMatchDemo from '$lib/components/demos/scripture-match/ScriptureMatchDemo.svelte';
-	import { SITE_NAME, SITE_URL } from '$lib/config/site';
+	import ScriptureMatchDemo from '#lib/components/demos/scripture-match/ScriptureMatchDemo.svelte';
+	import { SITE_NAME, SITE_URL } from '#lib/config/site.ts';
 
 	const pageTitle = `Scripture Match — ${SITE_NAME}`;
 	const description =

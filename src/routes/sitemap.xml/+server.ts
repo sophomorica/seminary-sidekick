@@ -1,6 +1,6 @@
 import type { Config } from '@sveltejs/adapter-vercel';
-import { listPublishedPosts } from '$lib/server/posts';
-import { SITE_URL } from '$lib/config/site';
+import { listPublishedPosts } from '#lib/server/posts.ts';
+import { SITE_URL } from '#lib/config/site.ts';
 
 /**
  * Sitemap 0.9 — auto-generated from the route list + news posts.

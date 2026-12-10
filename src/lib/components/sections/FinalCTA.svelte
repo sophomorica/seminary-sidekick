@@ -18,8 +18,8 @@
   Placed last in homepage composition (see CLAUDE.md example).
 -->
 <script lang="ts">
-	import StoreButtons from '$lib/components/brand/StoreButtons.svelte';
-	import { reveal } from '$lib/actions';
+	import StoreButtons from '#lib/components/brand/StoreButtons.svelte';
+	import { reveal } from '#lib/actions/index.ts';
 </script>
 
 <section

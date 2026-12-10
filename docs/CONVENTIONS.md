@@ -69,7 +69,7 @@ Rules:
 
 - **Never hand-edit `src/lib/data/doctrinalMastery.json`.** If a scripture needs to change, edit the Dart source in the Flutter app, then re-run the port script to regenerate the JSON.
 - **Never derive scripture data from the legacy webpage repo's git history** (`passages.json`, `doctrinalMastery.json` from the deleted React app). That data is incomplete — most `fullPassage` fields were `"TODO"`. The Flutter source is authoritative and complete.
-- **Demos and pages should import from `$lib/data/scriptures`** (the helpers module), not from the JSON directly. `getScripture()`, `getScripturesByBook()`, `pickRandomScriptures()`, etc. live there. This keeps the data shape encapsulated.
+- **Demos and pages should import from `#lib/data/scriptures.ts`** (the helpers module), not from the JSON directly. `getScripture()`, `getScripturesByBook()`, `pickRandomScriptures()`, etc. live there. This keeps the data shape encapsulated.
 - **Schema mirrors the Flutter `Scripture` model:** `id`, `book` (one of `oldTestament`/`newTestament`/`bookOfMormon`/`doctrineAndCovenants`), `volume`, `reference`, `name`, `keyPhrase`, `fullText`. Computed Flutter fields (`words`, `wordCount`) are not serialized — derive client-side: `s.fullText.split(/\s+/)`.
 
 Regeneration instructions and the port-script reference live in

@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { MAIN_NAV } from '$lib/config/nav';
-	import Logo from '$lib/components/brand/Logo.svelte';
-	import StoreButtons from '$lib/components/brand/StoreButtons.svelte';
+	import { MAIN_NAV } from '#lib/config/nav.ts';
+	import Logo from '#lib/components/brand/Logo.svelte';
+	import StoreButtons from '#lib/components/brand/StoreButtons.svelte';
 	import { Menu, X } from 'lucide-svelte';
-	import { cn } from '$lib/utils';
+	import { cn } from '#lib/utils.ts';
 
 	let isOpen = $state(false);
 

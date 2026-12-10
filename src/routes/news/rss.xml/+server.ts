@@ -1,6 +1,6 @@
 import type { Config } from '@sveltejs/adapter-vercel';
-import { listPublishedPosts } from '$lib/server/posts';
-import { SITE_NAME, SITE_URL, CONTACT_EMAIL } from '$lib/config/site';
+import { listPublishedPosts } from '#lib/server/posts.ts';
+import { SITE_NAME, SITE_URL, CONTACT_EMAIL } from '#lib/config/site.ts';
 
 /**
  * RSS 2.0 feed for the news blog.

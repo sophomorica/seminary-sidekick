@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { onMount, untrack } from 'svelte';
 	import { Clock3 } from 'lucide-svelte';
-	import type { Scripture } from '$lib/data/types';
-	import { cn } from '$lib/utils';
+	import type { Scripture } from '#lib/data/types.ts';
+	import { cn } from '#lib/utils.ts';
 	import { GroupSbTypingController, type GroupSbTypedChar } from './groupSbTypingController';
 	import { DNF_MISTAKE_COUNT, type GroupSbTypingDifficulty } from './scriptureBuilder';
 	import { punctuation } from './wordCommitEngine';

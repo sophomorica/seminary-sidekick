@@ -1,6 +1,6 @@
 import type { Config } from '@sveltejs/adapter-vercel';
-import { listIdeas } from '$lib/server/teachingIdeas';
-import { masteryHub } from '$lib/teach/ideas';
+import { listIdeas } from '#lib/server/teachingIdeas.ts';
+import { masteryHub } from '#lib/teach/ideas.ts';
 import type { PageServerLoad } from './$types';
 
 export const prerender = false;

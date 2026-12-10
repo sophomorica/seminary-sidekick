@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { Check, Clock3, LoaderCircle, Trophy, X } from 'lucide-svelte';
-	import { cn } from '$lib/utils';
+	import { cn } from '#lib/utils.ts';
 	import {
 		GroupPlayError,
 		submitAnswer,
@@ -9,7 +9,7 @@
 		type GroupPlayPlayer,
 		type GroupPlayRoom,
 		type SubmitAnswerResult
-	} from '$lib/services/groupPlay';
+	} from '#lib/services/groupPlay.ts';
 
 	type Props = {
 		room: GroupPlayRoom;

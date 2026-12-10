@@ -1,21 +1,15 @@
-<!--
-  /teachers/printouts — Scripture Builder classroom printouts.
-
-  Full doctrinal-mastery library from `$lib/data/scriptures`.
-  Finder + this-week pin. Three US Letter levels per verse.
--->
 <script lang="ts">
-	import { browser } from '$app/environment';
+	import { browser } from '$app/env';
 	import { afterNavigate } from '$app/navigation';
 	import { page } from '$app/state';
-	import VerseFinder from '$lib/components/printouts/VerseFinder.svelte';
-	import { SITE_NAME, SITE_URL } from '$lib/config/site';
-	import { TOTAL_SCRIPTURES } from '$lib/data/scriptures';
+	import VerseFinder from '#lib/components/printouts/VerseFinder.svelte';
+	import { SITE_NAME, SITE_URL } from '#lib/config/site.ts';
+	import { TOTAL_SCRIPTURES } from '#lib/data/scriptures.ts';
 	import {
 		PRINTOUT_VERSE_COUNT,
 		PRINTOUT_VERSE_PARAM,
 		printoutSlugFromSearch
-	} from '$lib/scripture-builder/printouts';
+	} from '#lib/scripture-builder/printouts.ts';
 
 	let { data } = $props();
 
@@ -39,6 +33,13 @@
 	afterNavigate(applySlugFromUrl);
 </script>
 
+<!--
+  /teachers/printouts — Scripture Builder classroom printouts.
+
+  Full doctrinal-mastery library from `#lib/data/scriptures.ts`.
+  Finder + this-week pin. Three US Letter levels per verse.
+-->
+
 <svelte:head>
 	<title>{pageTitle}</title>
 	<meta name="description" content={pageDescription} />
@@ -61,6 +62,7 @@
 		>
 			Scripture Builder printouts
 		</h1>
+
 		<p class="mt-3 text-body-md text-on-surface-variant md:text-lg">
 			Print tiles or first-letter hints. Same chunks as the app. All
 			{TOTAL_SCRIPTURES} doctrinal-mastery verses.
