@@ -5,8 +5,8 @@ import {
 	PRINTOUT_VERSES,
 	isPrintoutLevel,
 	loadPrintoutScripture
-} from '$lib/scripture-builder/printouts';
-import { buildPrintoutSheet } from '$lib/scripture-builder/printoutSheet';
+} from '#lib/scripture-builder/printouts.ts';
+import { buildPrintoutSheet } from '#lib/scripture-builder/printoutSheet.ts';
 
 export const prerender = true;
 

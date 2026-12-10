@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { AlertTriangle, Crown, LoaderCircle, Medal, Trophy } from 'lucide-svelte';
-	import type { GroupPlayPlayer, GroupPlayRoom, GroupSbFinish } from '$lib/services/groupPlay';
+	import type { GroupPlayPlayer, GroupPlayRoom, GroupSbFinish } from '#lib/services/groupPlay.ts';
 	import PostGameAppCta from './PostGameAppCta.svelte';
 	import { parseScriptureBuilderSetup, rankScriptureBuilderPlayers } from './scriptureBuilder';
 

@@ -35,11 +35,11 @@
 		ArrowRight
 	} from 'lucide-svelte';
 
-	import { Button } from '$lib/components/ui/button';
-	import StoreButtons from '$lib/components/brand/StoreButtons.svelte';
-	import PremiumFeature from '$lib/components/premium/PremiumFeature.svelte';
-	import SampleOutput from '$lib/components/premium/SampleOutput.svelte';
-	import { SITE_NAME, SITE_URL } from '$lib/config/site';
+	import { Button } from '#lib/components/ui/button/index.ts';
+	import StoreButtons from '#lib/components/brand/StoreButtons.svelte';
+	import PremiumFeature from '#lib/components/premium/PremiumFeature.svelte';
+	import SampleOutput from '#lib/components/premium/SampleOutput.svelte';
+	import { SITE_NAME, SITE_URL } from '#lib/config/site.ts';
 
 	const pageTitle = `Seminary Sidekick AI — Premium`;
 	const pageDescription =

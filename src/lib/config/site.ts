@@ -1,4 +1,4 @@
-import { withPromo } from '$lib/utils/promo';
+import { withPromo } from '#lib/utils/promo.ts';
 
 /**
  * Site-level metadata. Edit here, not in components.

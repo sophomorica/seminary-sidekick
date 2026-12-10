@@ -3,7 +3,7 @@
  *
  * Content posts publish on a schedule from Supabase instead of shipping as
  * .svx files in PRs (see supabase/migrations/*_posts.sql). This module is
- * pure: no SvelteKit `$env` / `$lib/server` imports, so Playwright can
+ * pure: no SvelteKit `$env` / `#lib/server` imports, so Playwright can
  * import it directly with a mocked fetch (tests/remote-posts.spec.ts).
  *
  * Used by $lib/server/posts.ts, which adds env + caching on top.

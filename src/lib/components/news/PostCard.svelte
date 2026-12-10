@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { NewsPostFrontmatter } from '$lib/content/schema';
+	import type { NewsPostFrontmatter } from '#lib/content/schema.ts';
 
 	/**
 	 * PostCard — compact, beautiful card for the news index.

@@ -1,8 +1,8 @@
 <!-- /teach/[book] — ideas tagged to one book, grouped by type, with an honest note when it's thin. -->
 <script lang="ts">
-	import IdeaCard from '$lib/components/teach/IdeaCard.svelte';
-	import { SITE_NAME, SITE_URL } from '$lib/config/site';
-	import { COURSE_LABELS } from '$lib/teach/ideas';
+	import IdeaCard from '#lib/components/teach/IdeaCard.svelte';
+	import { SITE_NAME, SITE_URL } from '#lib/config/site.ts';
+	import { COURSE_LABELS } from '#lib/teach/ideas.ts';
 
 	let { data } = $props();
 	const name = $derived(data.book.name === 'D&C' ? 'Doctrine and Covenants' : data.book.name);

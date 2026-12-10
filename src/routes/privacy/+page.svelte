@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { SITE_NAME, SITE_URL, CONTACT_EMAIL } from '$lib/config/site';
+	import { SITE_NAME, SITE_URL, CONTACT_EMAIL } from '#lib/config/site.ts';
 
 	const effectiveDate = 'August 13, 2026';
 	const pageTitle = `Privacy Policy — ${SITE_NAME}`;

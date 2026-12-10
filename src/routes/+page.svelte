@@ -31,17 +31,17 @@
 -->
 
 <script lang="ts">
-	import Hero from '$lib/components/sections/Hero.svelte';
-	import HowItWorks from '$lib/components/sections/HowItWorks.svelte';
-	import { QuickQuizDemo } from '$lib/components/demos/quick-quiz';
-	import PremiumPeek from '$lib/components/sections/PremiumPeek.svelte';
-	import { ScriptureMatchDemo } from '$lib/components/demos/scripture-match';
-	import ClassPlay from '$lib/components/sections/ClassPlay.svelte';
-	import ForTeachersStrip from '$lib/components/sections/ForTeachersStrip.svelte';
-	import NewsPreview from '$lib/components/sections/NewsPreview.svelte';
-	import FinalCTA from '$lib/components/sections/FinalCTA.svelte';
+	import Hero from '#lib/components/sections/Hero.svelte';
+	import HowItWorks from '#lib/components/sections/HowItWorks.svelte';
+	import { QuickQuizDemo } from '#lib/components/demos/quick-quiz/index.ts';
+	import PremiumPeek from '#lib/components/sections/PremiumPeek.svelte';
+	import { ScriptureMatchDemo } from '#lib/components/demos/scripture-match/index.ts';
+	import ClassPlay from '#lib/components/sections/ClassPlay.svelte';
+	import ForTeachersStrip from '#lib/components/sections/ForTeachersStrip.svelte';
+	import NewsPreview from '#lib/components/sections/NewsPreview.svelte';
+	import FinalCTA from '#lib/components/sections/FinalCTA.svelte';
 
-	import { SITE_NAME, TAGLINE } from '$lib/config/site';
+	import { SITE_NAME, TAGLINE } from '#lib/config/site.ts';
 
 	let { data } = $props();
 

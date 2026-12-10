@@ -13,8 +13,8 @@
  * 5-minute tick plus this cache plus the routes' ISR window.
  */
 
-import { loadPosts, type LoadedPost } from '$lib/content/loadPosts';
-import type { NewsPostFrontmatter } from '$lib/content/schema';
+import { loadPosts, type LoadedPost } from '#lib/content/loadPosts.ts';
+import type { NewsPostFrontmatter } from '#lib/content/schema.ts';
 import {
 	fetchLivePosts,
 	mergePosts,
@@ -22,8 +22,8 @@ import {
 	rowToSummary,
 	type PostRow,
 	type RemotePostDetail
-} from '$lib/content/remotePosts';
-import { SUPABASE_ANON_KEY, SUPABASE_URL } from '$lib/config/supabase';
+} from '#lib/content/remotePosts.ts';
+import { SUPABASE_ANON_KEY, SUPABASE_URL } from '#lib/config/supabase.ts';
 
 const CACHE_MS = 60_000;
 

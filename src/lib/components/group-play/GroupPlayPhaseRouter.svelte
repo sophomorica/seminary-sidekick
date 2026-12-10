@@ -4,7 +4,7 @@
 		GroupPlayPlayer,
 		GroupPlayRoom,
 		GroupSbFinish
-	} from '$lib/services/groupPlay';
+	} from '#lib/services/groupPlay.ts';
 	import QuizPlayer from './QuizPlayer.svelte';
 	import QuizResults from './QuizResults.svelte';
 	import ScriptureBuilderPlayer from './ScriptureBuilderPlayer.svelte';

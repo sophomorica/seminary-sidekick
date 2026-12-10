@@ -8,7 +8,7 @@
 
 import type { Actions } from './$types';
 import { fail } from '@sveltejs/kit';
-import { joinClassPlayWaitlist } from '$lib/server/waitlist';
+import { joinClassPlayWaitlist } from '#lib/server/waitlist.ts';
 
 export const actions: Actions = {
 	joinWaitlist: async ({ request }) => {

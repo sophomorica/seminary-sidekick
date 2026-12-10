@@ -8,8 +8,8 @@
   composition lands in TASK-C-100.
 -->
 <script lang="ts">
-	import QuickQuizDemo from '$lib/components/demos/quick-quiz/QuickQuizDemo.svelte';
-	import { SITE_NAME, SITE_URL } from '$lib/config/site';
+	import QuickQuizDemo from '#lib/components/demos/quick-quiz/QuickQuizDemo.svelte';
+	import { SITE_NAME, SITE_URL } from '#lib/config/site.ts';
 
 	const pageTitle = `Quick Quiz — ${SITE_NAME}`;
 	const pageDescription =

@@ -2,7 +2,7 @@
  * Plausible — live seminarysidekick.com snippet is present.
  *
  * Pageviews are auto-captured by pa-*.js (History API). Custom events
- * go through `$lib/analytics/plausible.ts` and no-op when the stub is
+ * go through `#lib/analytics/plausible.ts` and no-op when the stub is
  * missing (SSR / unit-less tests).
  */
 

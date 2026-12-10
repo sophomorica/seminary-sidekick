@@ -20,8 +20,8 @@
   This is a head-only component. It renders nothing in the body.
 -->
 <script lang="ts">
-	import { SITE_NAME, SITE_URL, DEFAULT_OG_IMAGE } from '$lib/config/site';
-	import type { JsonLd } from '$lib/utils/jsonLd';
+	import { SITE_NAME, SITE_URL, DEFAULT_OG_IMAGE } from '#lib/config/site.ts';
+	import type { JsonLd } from '#lib/utils/jsonLd.ts';
 
 	type OgType = 'website' | 'article' | 'profile' | 'book' | 'video.other';
 
