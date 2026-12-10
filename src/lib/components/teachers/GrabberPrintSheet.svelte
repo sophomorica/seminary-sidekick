@@ -3,7 +3,7 @@
   printout-letter from app.css. Original copy only.
 -->
 <script lang="ts">
-	import type { Grabber } from '$lib/teachers/mixer';
+	import type { Grabber } from '#lib/teachers/mixer.ts';
 
 	let { grabber }: { grabber: Grabber } = $props();
 

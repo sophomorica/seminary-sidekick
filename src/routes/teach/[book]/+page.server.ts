@@ -1,7 +1,7 @@
 import { error } from '@sveltejs/kit';
 import type { Config } from '@sveltejs/adapter-vercel';
-import { listIdeas } from '$lib/server/teachingIdeas';
-import { findBook, groupByCategory, ideasForBook } from '$lib/teach/ideas';
+import { listIdeas } from '#lib/server/teachingIdeas.ts';
+import { findBook, groupByCategory, ideasForBook } from '#lib/teach/ideas.ts';
 import type { PageServerLoad } from './$types';
 
 export const prerender = false;

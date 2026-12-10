@@ -8,7 +8,7 @@
  * Punctuation is never a hint (it is auto-fill in the app).
  */
 
-import { punctuation } from '$lib/components/group-play/wordCommitEngine';
+import { punctuation } from '#lib/components/group-play/wordCommitEngine.ts';
 
 export function firstLetterIndices(target: string): number[] {
 	const indices: number[] = [];

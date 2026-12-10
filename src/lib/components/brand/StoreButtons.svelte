@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { track } from '$lib/analytics/plausible';
-	import { IOS_URL, ANDROID_URL, IOS_AVAILABLE, ANDROID_AVAILABLE } from '$lib/config/store';
-	import { STORE_CAMPAIGN, withPromo } from '$lib/utils/promo';
-	import { Button } from '$lib/components/ui/button';
-	import { cn } from '$lib/utils';
+	import { track } from '#lib/analytics/plausible.ts';
+	import { IOS_URL, ANDROID_URL, IOS_AVAILABLE, ANDROID_AVAILABLE } from '#lib/config/store.ts';
+	import { STORE_CAMPAIGN, withPromo } from '#lib/utils/promo.ts';
+	import { Button } from '#lib/components/ui/button/index.ts';
+	import { cn } from '#lib/utils.ts';
 	import { Apple, Smartphone } from 'lucide-svelte';
 
 	let {

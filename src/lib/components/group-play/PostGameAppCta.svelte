@@ -1,5 +1,5 @@
 <script lang="ts">
-	import StoreButtons from '$lib/components/brand/StoreButtons.svelte';
+	import StoreButtons from '#lib/components/brand/StoreButtons.svelte';
 </script>
 
 <!--

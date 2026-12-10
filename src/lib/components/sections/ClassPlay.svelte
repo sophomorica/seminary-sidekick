@@ -39,9 +39,9 @@
    - Plausible-but-fake student first names only (Sarah, Eli, Maya, Jonas).
 -->
 <script lang="ts">
-	import ClassPlayTestingNotice from '$lib/components/ClassPlayTestingNotice.svelte';
-	import WaitlistForm from '$lib/components/forms/WaitlistForm.svelte';
-	import { Button } from '$lib/components/ui/button';
+	import ClassPlayTestingNotice from '#lib/components/ClassPlayTestingNotice.svelte';
+	import WaitlistForm from '#lib/components/forms/WaitlistForm.svelte';
+	import { Button } from '#lib/components/ui/button/index.ts';
 	import {
 		ArrowRight,
 		Bookmark,
@@ -51,7 +51,7 @@
 		Users,
 		Zap
 	} from 'lucide-svelte';
-	import { reveal } from '$lib/actions';
+	import { reveal } from '#lib/actions/index.ts';
 
 	type LeaderboardRow = {
 		rank: number;

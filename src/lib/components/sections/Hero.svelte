@@ -14,9 +14,9 @@
   element under <AppNav />.
 -->
 <script lang="ts">
-	import { Button } from '$lib/components/ui/button';
-	import StoreButtons from '$lib/components/brand/StoreButtons.svelte';
-	import { SUITE_KICKER } from '$lib/config/site';
+	import { Button } from '#lib/components/ui/button/index.ts';
+	import StoreButtons from '#lib/components/brand/StoreButtons.svelte';
+	import { SUITE_KICKER } from '#lib/config/site.ts';
 	import { ArrowRight } from 'lucide-svelte';
 
 	/**

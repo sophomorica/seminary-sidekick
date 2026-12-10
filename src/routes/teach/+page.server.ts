@@ -1,5 +1,5 @@
 import type { Config } from '@sveltejs/adapter-vercel';
-import { listIdeas } from '$lib/server/teachingIdeas';
+import { listIdeas } from '#lib/server/teachingIdeas.ts';
 import {
 	BOOKS,
 	CATEGORY_LABELS,
@@ -7,7 +7,7 @@ import {
 	filterIdeas,
 	findBook,
 	ideasForBook
-} from '$lib/teach/ideas';
+} from '#lib/teach/ideas.ts';
 import type { PageServerLoad } from './$types';
 
 export const prerender = false;

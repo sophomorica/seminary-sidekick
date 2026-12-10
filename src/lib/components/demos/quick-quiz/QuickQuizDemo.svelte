@@ -28,10 +28,14 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { Check, X } from 'lucide-svelte';
-	import { ALL_SCRIPTURES, pickRandomScriptures, TOTAL_SCRIPTURES } from '$lib/data/scriptures';
-	import type { Scripture } from '$lib/data/types';
-	import StoreButtons from '$lib/components/brand/StoreButtons.svelte';
-	import { cn, tv } from '$lib/utils';
+	import {
+		ALL_SCRIPTURES,
+		pickRandomScriptures,
+		TOTAL_SCRIPTURES
+	} from '#lib/data/scriptures.ts';
+	import type { Scripture } from '#lib/data/types.ts';
+	import StoreButtons from '#lib/components/brand/StoreButtons.svelte';
+	import { cn, tv } from '#lib/utils.ts';
 
 	let { placement }: { placement: string } = $props();
 
