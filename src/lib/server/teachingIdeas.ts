@@ -4,8 +4,8 @@
  * Cached per server instance for 10 minutes.
  */
 
-import { SUPABASE_ANON_KEY, SUPABASE_URL } from '$lib/config/supabase';
-import { fetchIdeas, type TeachingIdea } from '$lib/teach/ideas';
+import { SUPABASE_ANON_KEY, SUPABASE_URL } from '#lib/config/supabase.ts';
+import { fetchIdeas, type TeachingIdea } from '#lib/teach/ideas.ts';
 
 const CACHE_MS = 10 * 60_000;
 let cache: { at: number; ideas: TeachingIdea[] } | null = null;

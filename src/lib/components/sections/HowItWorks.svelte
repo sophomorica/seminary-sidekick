@@ -11,8 +11,8 @@
   - Gold only on the Master moment (scripture-mastery, not premium-AI).
 -->
 <script lang="ts">
-	import { ScriptureBuilderShowcase } from '$lib/components/demos/scripture-builder';
-	import { reveal } from '$lib/actions';
+	import { ScriptureBuilderShowcase } from '#lib/components/demos/scripture-builder/index.ts';
+	import { reveal } from '#lib/actions/index.ts';
 </script>
 
 <section

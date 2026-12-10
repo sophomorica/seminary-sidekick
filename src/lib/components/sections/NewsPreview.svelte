@@ -24,10 +24,10 @@
   Composition into the homepage happens in TASK-C-100 (not here).
 -->
 <script lang="ts">
-	import { Button } from '$lib/components/ui/button';
+	import { Button } from '#lib/components/ui/button/index.ts';
 	import { ArrowRight } from 'lucide-svelte';
-	import { reveal } from '$lib/actions';
-	import type { NewsPostFrontmatter } from '$lib/content/schema';
+	import { reveal } from '#lib/actions/index.ts';
+	import type { NewsPostFrontmatter } from '#lib/content/schema.ts';
 
 	let { posts }: { posts: NewsPostFrontmatter[] } = $props();
 

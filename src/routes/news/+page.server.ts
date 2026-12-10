@@ -1,5 +1,5 @@
 import type { Config } from '@sveltejs/adapter-vercel';
-import { listPublishedPosts } from '$lib/server/posts';
+import { listPublishedPosts } from '#lib/server/posts.ts';
 import type { PageServerLoad } from './$types';
 
 // Request-time (not prerendered) so scheduled Supabase posts appear without a

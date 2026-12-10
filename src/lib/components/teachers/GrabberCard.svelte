@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { Button } from '$lib/components/ui/button';
-	import type { Grabber, GrabberIcon } from '$lib/teachers/mixer';
+	import { Button } from '#lib/components/ui/button/index.ts';
+	import type { Grabber, GrabberIcon } from '#lib/teachers/mixer.ts';
 	import { Icon, Printer, IdCard, Compass, Users, Armchair, Layers } from 'lucide-svelte';
 
 	let { grabber }: { grabber: Grabber } = $props();
