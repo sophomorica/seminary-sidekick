@@ -49,7 +49,8 @@ function rows() {
 			slug: 'doctrinal-mastery-a-parents-guide',
 			title: "Doctrinal mastery: a parent's guide",
 			summary: "A parent's guide to the 100 doctrinal mastery scriptures.",
-			body_md: '## What is doctrinal mastery?\n\nThe list of 100 scripture passages.',
+			body_md:
+				'## What is doctrinal mastery?\n\nThe list of 100 scripture passages.\n\nGet it on the [App Store](https://apps.apple.com/us/app/seminary-sidekick/id6780003239) or [Google Play](https://play.google.com/store/apps/details?id=com.seminarysidekick.app).',
 			tags: ['parents'],
 			status: 'published',
 			publish_at: iso(now - 3 * HOUR),

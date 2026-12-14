@@ -1,3 +1,5 @@
+import { ANDROID_URL, IOS_URL } from '../config/store';
+
 /**
  * Promo-strip tags for outbound links.
  *
@@ -21,11 +23,30 @@ export type PromoLink = {
 	campaign: string;
 	content?: string;
 	store?: PromoStore;
+	/** Defaults to `PROMO_SOURCE`. The doctrinal-mastery guide passes its own. */
+	source?: string;
+	/** iOS campaign token. Defaults to `medium`, which is how nav, footer, and news links work. */
+	ct?: string;
 };
 
-export function withPromo({ href, medium, campaign, content, store }: PromoLink): string {
+/** Tags for the store links inside the /doctrinal-mastery article. Other placements stay on `PROMO_SOURCE`. */
+export const DOCTRINAL_GUIDE_STORE = {
+	source: 'narrowroadstudios',
+	medium: 'web',
+	campaign: 'doctrinal-mastery'
+} as const;
+
+export function withPromo({
+	href,
+	medium,
+	campaign,
+	content,
+	store,
+	source,
+	ct
+}: PromoLink): string {
 	const tags = new URLSearchParams({
-		utm_source: PROMO_SOURCE,
+		utm_source: source ?? PROMO_SOURCE,
 		utm_medium: medium,
 		utm_campaign: campaign
 	});
@@ -46,10 +67,36 @@ export function withPromo({ href, medium, campaign, content, store }: PromoLink)
 		// Apple drops utm_* before the install is attributed. `ct` is the
 		// campaign token App Store Connect keeps, so it carries the placement.
 		// TODO: add `pt` once an Apple provider token exists in this repo.
-		url.searchParams.set('ct', medium);
+		url.searchParams.set('ct', ct ?? medium);
 	}
 
 	return preserveHostOnlyPath(href, url);
+}
+
+export function doctrinalGuideStoreHref(store: PromoStore): string {
+	return withPromo({
+		href: store === 'ios' ? IOS_URL : ANDROID_URL,
+		source: DOCTRINAL_GUIDE_STORE.source,
+		medium: DOCTRINAL_GUIDE_STORE.medium,
+		campaign: DOCTRINAL_GUIDE_STORE.campaign,
+		store,
+		ct: store === 'ios' ? DOCTRINAL_GUIDE_STORE.campaign : undefined
+	});
+}
+
+/** Rewrites exact bare store hrefs in trusted post HTML. Already-tagged hrefs are left alone. */
+export function tagDoctrinalGuideStoreLinks(html: string): string {
+	const replacements: Array<[string, string]> = [
+		[IOS_URL, doctrinalGuideStoreHref('ios')],
+		[ANDROID_URL, doctrinalGuideStoreHref('android')]
+	];
+	let out = html;
+	for (const [bare, tagged] of replacements) {
+		const attr = tagged.replaceAll('&', '&amp;').replaceAll('"', '&quot;');
+		out = out.replaceAll(`href="${bare}"`, `href="${attr}"`);
+		out = out.replaceAll(`href='${bare}'`, `href='${attr}'`);
+	}
+	return out;
 }
 
 /** `new URL('https://example.com')` inserts a slash the input did not have. */
