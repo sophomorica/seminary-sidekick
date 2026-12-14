@@ -6,7 +6,7 @@ import { readFileSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
 import { STUDIO_CREDIT } from '../src/lib/config/site';
 import { ANDROID_URL, IOS_URL } from '../src/lib/config/store';
-import { STORE_CAMPAIGN, withPromo } from '../src/lib/utils/promo';
+import { STORE_CAMPAIGN, tagDoctrinalGuideStoreLinks, withPromo } from '../src/lib/utils/promo';
 
 const NEWS_POSTS = [
 	'src/content/news/1-0-8-ios-and-android.svx',
@@ -53,6 +53,40 @@ test.describe('withPromo', () => {
 		expect(STUDIO_CREDIT.href).toBe(
 			'https://narrowroadstudios.com?utm_source=sidekick&utm_medium=footer&utm_campaign=ecosystem'
 		);
+	});
+
+	test('a play listing that already has a query keeps that query and adds referrer', () => {
+		const href = withPromo({
+			href: 'https://play.google.com/store/apps/details?id=com.example.app&hl=en',
+			medium: 'web',
+			campaign: 'doctrinal-mastery',
+			source: 'narrowroadstudios',
+			store: 'android'
+		});
+		const url = new URL(href);
+		expect(url.searchParams.get('id')).toBe('com.example.app');
+		expect(url.searchParams.get('hl')).toBe('en');
+		expect(href).toContain('?id=com.example.app&hl=en&referrer=');
+		expect(href).not.toContain('?referrer=');
+		expect(url.searchParams.get('referrer')).toBe(
+			'utm_source=narrowroadstudios&utm_medium=web&utm_campaign=doctrinal-mastery'
+		);
+	});
+
+	test('doctrinal guide html tags bare store hrefs only', () => {
+		const already = `${IOS_URL}?ct=nav`;
+		const html = `<p><a href="${IOS_URL}">App Store</a> or <a href="${ANDROID_URL}">Google Play</a> <a href="${already}">nav</a></p>`;
+		const out = tagDoctrinalGuideStoreLinks(html);
+		expect(out).toContain(
+			'href="https://apps.apple.com/us/app/seminary-sidekick/id6780003239?utm_source=narrowroadstudios&amp;utm_medium=web&amp;utm_campaign=doctrinal-mastery&amp;ct=doctrinal-mastery"'
+		);
+		expect(out).toContain(
+			'href="https://play.google.com/store/apps/details?id=com.seminarysidekick.app&amp;referrer=utm_source%3Dnarrowroadstudios%26utm_medium%3Dweb%26utm_campaign%3Ddoctrinal-mastery"'
+		);
+		expect(out).toContain(`href="${already}"`);
+		expect(out).not.toContain(`href="${IOS_URL}"`);
+		expect(out).not.toContain(`href="${ANDROID_URL}"`);
+		expect(out).not.toContain('pt=');
 	});
 
 	test('news posts use the news placement', () => {
