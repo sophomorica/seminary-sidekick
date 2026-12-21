@@ -7,7 +7,7 @@
 		type GroupPlayPlayer,
 		type GroupPlayRoom,
 		type GroupSbFinish
-	} from '$lib/services/groupPlay';
+	} from '#lib/services/groupPlay.ts';
 	import SbRaceBoard from './SbRaceBoard.svelte';
 	import SbRaceTypingBoard from './SbRaceTypingBoard.svelte';
 	import {

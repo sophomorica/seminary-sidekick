@@ -1,7 +1,7 @@
-import { guidePath } from '$lib/config/guides';
-import { SITE_URL } from '$lib/config/site';
-import { contentCache } from '$lib/server/contentCache';
-import { listGuides, listNews } from '$lib/server/posts';
+import { guidePath } from '#lib/config/guides.ts';
+import { SITE_URL } from '#lib/config/site.ts';
+import { contentCache } from '#lib/server/contentCache.ts';
+import { listGuides, listNews } from '#lib/server/posts.ts';
 
 /**
  * Sitemap 0.9 — auto-generated from the route list + news posts.

@@ -16,12 +16,12 @@
   Sections alternate surface ↔ surface-container-low for rhythm.
 -->
 <script lang="ts">
-	import { Button } from '$lib/components/ui/button';
-	import * as Card from '$lib/components/ui/card';
-	import ClassPlayTestingNotice from '$lib/components/ClassPlayTestingNotice.svelte';
-	import WaitlistForm from '$lib/components/forms/WaitlistForm.svelte';
-	import SavedClass from '$lib/components/sections/SavedClass.svelte';
-	import { CONTACT_EMAIL, SITE_NAME, SITE_URL } from '$lib/config/site';
+	import { Button } from '#lib/components/ui/button/index.ts';
+	import * as Card from '#lib/components/ui/card/index.ts';
+	import ClassPlayTestingNotice from '#lib/components/ClassPlayTestingNotice.svelte';
+	import WaitlistForm from '#lib/components/forms/WaitlistForm.svelte';
+	import SavedClass from '#lib/components/sections/SavedClass.svelte';
+	import { CONTACT_EMAIL, SITE_NAME, SITE_URL } from '#lib/config/site.ts';
 	import {
 		Icon,
 		Timer,

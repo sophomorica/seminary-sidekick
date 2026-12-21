@@ -28,11 +28,11 @@
 		RotateCcw,
 		Icon
 	} from 'lucide-svelte';
-	import { getScripture } from '$lib/data/scriptures';
-	import type { Scripture } from '$lib/data/types';
-	import { Button } from '$lib/components/ui/button';
-	import * as Card from '$lib/components/ui/card';
-	import { cn } from '$lib/utils';
+	import { getScripture } from '#lib/data/scriptures.ts';
+	import type { Scripture } from '#lib/data/types.ts';
+	import { Button } from '#lib/components/ui/button/index.ts';
+	import * as Card from '#lib/components/ui/card/index.ts';
+	import { cn } from '#lib/utils.ts';
 
 	type Phase = 'study' | 'build' | 'prove' | 'master';
 

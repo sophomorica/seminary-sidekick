@@ -9,7 +9,7 @@
   Reused on the homepage <ClassPlay /> section and embedded in
   /for-teachers. Posts to a SvelteKit form action — `?/joinWaitlist`
   on the route the form lives on. Each route delegates to the shared
-  helper at `$lib/server/waitlist.ts`.
+  helper at `#lib/server/waitlist.ts`.
 
   Progressive enhancement via `use:enhance` — works without JS, gets
   a smooth no-reload submission flow with JS on.
@@ -29,9 +29,9 @@
 -->
 <script lang="ts">
 	import { applyAction, enhance } from '$app/forms';
-	import { Button } from '$lib/components/ui/button';
-	import { Input } from '$lib/components/ui/input';
-	import { Label } from '$lib/components/ui/label';
+	import { Button } from '#lib/components/ui/button/index.ts';
+	import { Input } from '#lib/components/ui/input/index.ts';
+	import { Label } from '#lib/components/ui/label/index.ts';
 	import { CheckCircle2, Send } from 'lucide-svelte';
 
 	type Placement = 'homepage' | 'for-teachers' | 'apps';

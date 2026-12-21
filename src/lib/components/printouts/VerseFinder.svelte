@@ -3,17 +3,17 @@
   Search + book facets + a result list. Not a 100-item select.
 -->
 <script lang="ts">
-	import PrintoutPreview from '$lib/components/printouts/PrintoutPreview.svelte';
-	import { Button } from '$lib/components/ui/button';
-	import { Input } from '$lib/components/ui/input';
-	import { Label } from '$lib/components/ui/label';
+	import PrintoutPreview from '#lib/components/printouts/PrintoutPreview.svelte';
+	import { Button } from '#lib/components/ui/button/index.ts';
+	import { Input } from '#lib/components/ui/input/index.ts';
+	import { Label } from '#lib/components/ui/label/index.ts';
 	import {
 		Tooltip,
 		TooltipContent,
 		TooltipProvider,
 		TooltipTrigger
-	} from '$lib/components/ui/tooltip';
-	import { BOOK_META, BOOK_ORDER } from '$lib/data/types';
+	} from '#lib/components/ui/tooltip/index.ts';
+	import { BOOK_META, BOOK_ORDER } from '#lib/data/types.ts';
 	import {
 		DEFAULT_PRINTOUT_SLUG,
 		LEVEL_COPY,
@@ -21,14 +21,14 @@
 		PRINTOUT_VERSE_COUNT,
 		loadPrintoutScripture,
 		type PrintoutLevel
-	} from '$lib/scripture-builder/printouts';
-	import { buildPrintoutSheet } from '$lib/scripture-builder/printoutSheet';
-	import type { ThisWeekPin } from '$lib/scripture-builder/thisWeek';
+	} from '#lib/scripture-builder/printouts.ts';
+	import { buildPrintoutSheet } from '#lib/scripture-builder/printoutSheet.ts';
+	import type { ThisWeekPin } from '#lib/scripture-builder/thisWeek.ts';
 	import {
 		findPrintoutVerses,
 		type FinderBook,
 		type FinderHit
-	} from '$lib/scripture-builder/verseFinder';
+	} from '#lib/scripture-builder/verseFinder.ts';
 	import { Printer } from 'lucide-svelte';
 
 	let {

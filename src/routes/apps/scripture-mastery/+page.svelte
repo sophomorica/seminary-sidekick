@@ -23,14 +23,14 @@
   you'll see it here." rather than a fixed date).
 -->
 <script lang="ts">
-	import { SITE_NAME, SITE_URL } from '$lib/config/site';
-	import { ANDROID_AVAILABLE } from '$lib/config/store';
-	import { Button } from '$lib/components/ui/button';
-	import * as Card from '$lib/components/ui/card';
-	import StoreButtons from '$lib/components/brand/StoreButtons.svelte';
-	import { ScriptureBuilderShowcase } from '$lib/components/demos/scripture-builder';
-	import { TOTAL_SCRIPTURES, countByBook } from '$lib/data/scriptures';
-	import { BOOK_META, BOOK_ORDER } from '$lib/data/types';
+	import { SITE_NAME, SITE_URL } from '#lib/config/site.ts';
+	import { ANDROID_AVAILABLE } from '#lib/config/store.ts';
+	import { Button } from '#lib/components/ui/button/index.ts';
+	import * as Card from '#lib/components/ui/card/index.ts';
+	import StoreButtons from '#lib/components/brand/StoreButtons.svelte';
+	import { ScriptureBuilderShowcase } from '#lib/components/demos/scripture-builder/index.ts';
+	import { TOTAL_SCRIPTURES, countByBook } from '#lib/data/scriptures.ts';
+	import { BOOK_META, BOOK_ORDER } from '#lib/data/types.ts';
 	import {
 		ArrowRight,
 		Blocks,
@@ -198,7 +198,7 @@
 			</p>
 
 			<div class="mt-10 flex flex-wrap items-center gap-3">
-				<StoreButtons size="default" showComingSoon />
+				<StoreButtons size="default" showComingSoon placement="scripture-mastery" />
 				<Button href="#see-scripture-builder" variant="outlined">
 					Watch Scripture Builder
 					<ArrowRight aria-hidden="true" />
@@ -503,7 +503,12 @@
 		</p>
 
 		<div class="mt-10 flex justify-center">
-			<StoreButtons variant="secondary" size="lg" showComingSoon />
+			<StoreButtons
+				variant="secondary"
+				size="lg"
+				showComingSoon
+				placement="scripture-mastery-final"
+			/>
 		</div>
 	</div>
 </section>

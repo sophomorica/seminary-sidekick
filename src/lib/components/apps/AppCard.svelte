@@ -25,7 +25,7 @@
 -->
 <script lang="ts">
 	import { ArrowRight, type Icon } from 'lucide-svelte';
-	import StoreButtons from '$lib/components/brand/StoreButtons.svelte';
+	import StoreButtons from '#lib/components/brand/StoreButtons.svelte';
 
 	let {
 		title,
@@ -107,7 +107,7 @@
 
 		{#if storeButtons}
 			<div class="mt-2">
-				<StoreButtons size="sm" />
+				<StoreButtons size="sm" placement="apps" />
 			</div>
 		{/if}
 

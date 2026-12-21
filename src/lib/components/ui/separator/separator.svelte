@@ -1,6 +1,6 @@
 <script lang="ts">
 	import type { HTMLAttributes } from 'svelte/elements';
-	import { cn } from '$lib/utils';
+	import { cn } from '#lib/utils.ts';
 
 	/**
 	 * Separator — used sparingly. Per THEME.md's "No-Line" philosophy,

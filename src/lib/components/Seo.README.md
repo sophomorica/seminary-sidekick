@@ -6,7 +6,7 @@ One-stop SEO + Open Graph + Twitter + JSON-LD for every page. Replaces hand-roll
 
 ```svelte
 <script lang="ts">
-	import Seo from '$lib/components/Seo.svelte';
+	import Seo from '#lib/components/Seo.svelte';
 </script>
 
 <Seo
@@ -17,7 +17,7 @@ One-stop SEO + Open Graph + Twitter + JSON-LD for every page. Replaces hand-roll
 />
 ```
 
-`title`, `description`, and `canonical` are required. `ogImage` falls back to `DEFAULT_OG_IMAGE` from `$lib/config/site`.
+`title`, `description`, and `canonical` are required. `ogImage` falls back to `DEFAULT_OG_IMAGE` from `#lib/config/site.ts`.
 
 ## Blog post (article)
 
@@ -42,12 +42,12 @@ One-stop SEO + Open Graph + Twitter + JSON-LD for every page. Replaces hand-roll
 
 ## JSON-LD structured data
 
-Helpers live in `$lib/utils/jsonLd`. Pass a single object or an array:
+Helpers live in `#lib/utils/jsonLd.ts`. Pass a single object or an array:
 
 ```svelte
 <script lang="ts">
-	import Seo from '$lib/components/Seo.svelte';
-	import { softwareApplication, webSite } from '$lib/utils/jsonLd';
+	import Seo from '#lib/components/Seo.svelte';
+	import { softwareApplication, webSite } from '#lib/utils/jsonLd.ts';
 </script>
 
 <Seo

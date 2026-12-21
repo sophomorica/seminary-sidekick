@@ -13,14 +13,14 @@
  *   24–30 Aug 2026 (lesson 35) is Psalms 49–51; 61–66; 69–72; 77–78; 85–86:
  *   https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/35
  *   That reading does not include Psalm 24:3–4 (the only Psalms verse in
- *   `$lib/data/scriptures`). Pin it as the proximal DM Psalm — do not claim
+ *   `#lib/data/scriptures.ts`). Pin it as the proximal DM Psalm — do not claim
  *   it is in this week’s CFM reading. Do not pin Moses for this week.
  *
  * Calendar days use America/Denver (released-time Mountain) so Vercel UTC
  * and a Mountain teacher agree on which Monday this is. Call this from
  * server `load()`, not again in the page, so SSR HTML and hydration match.
  *
- * Only slugs that resolve in `$lib/data/scriptures` are returned.
+ * Only slugs that resolve in `#lib/data/scriptures.ts` are returned.
  */
 
 import { getPrintoutVerse, loadPrintoutScripture } from './printouts';

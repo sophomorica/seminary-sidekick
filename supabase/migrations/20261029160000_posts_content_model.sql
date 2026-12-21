@@ -61,16 +61,21 @@ end $$;
 
 alter table public.posts alter column publish_at set not null;
 
-update public.posts set status = 'published' where status = 'scheduled';
-
+-- Old checks reject 'scheduled' -> 'published' while published_at is null, and reject dropping 'scheduled'.
 alter table public.posts drop constraint if exists posts_status_check;
 alter table public.posts drop constraint if exists posts_scheduled_needs_publish_at;
 alter table public.posts drop constraint if exists posts_published_needs_published_at;
+
+update public.posts set status = 'published' where status = 'scheduled';
+
 alter table public.posts add constraint posts_status_check check (status in ('draft', 'published'));
 
 update public.posts
 set kind = 'guide', slug = 'doctrinal-mastery'
 where slug in ('doctrinal-mastery-a-parents-guide', 'doctrinal-mastery');
+
+-- The old read policy depends on published_at, so drop it before that column.
+drop policy if exists "Live posts are readable" on public.posts;
 
 alter table public.posts drop column if exists tags;
 alter table public.posts drop column if exists hero_image_alt;

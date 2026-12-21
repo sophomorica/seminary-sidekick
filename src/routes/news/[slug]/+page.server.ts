@@ -1,6 +1,6 @@
 import { error } from '@sveltejs/kit';
-import { contentCache } from '$lib/server/contentCache';
-import { getNews } from '$lib/server/posts';
+import { contentCache } from '#lib/server/contentCache.ts';
+import { getNews } from '#lib/server/posts.ts';
 import type { PageServerLoad } from './$types';
 
 export const prerender = false;

@@ -1,5 +1,5 @@
-import { contentCache } from '$lib/server/contentCache';
-import { listNews } from '$lib/server/posts';
+import { contentCache } from '#lib/server/contentCache.ts';
+import { listNews } from '#lib/server/posts.ts';
 import type { PageServerLoad } from './$types';
 
 export const prerender = false;

@@ -15,7 +15,7 @@
  * Formspree form id, this module runs in "log-only" mode.
  */
 
-import { CLASS_PLAY_WAITLIST_ENDPOINT } from '$lib/config/site';
+import { CLASS_PLAY_WAITLIST_ENDPOINT } from '#lib/config/site.ts';
 
 /** Strict-enough email regex for first-pass validation. */
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;

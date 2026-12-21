@@ -28,10 +28,16 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { Check, X } from 'lucide-svelte';
-	import { ALL_SCRIPTURES, pickRandomScriptures, TOTAL_SCRIPTURES } from '$lib/data/scriptures';
-	import type { Scripture } from '$lib/data/types';
-	import StoreButtons from '$lib/components/brand/StoreButtons.svelte';
-	import { cn, tv } from '$lib/utils';
+	import {
+		ALL_SCRIPTURES,
+		pickRandomScriptures,
+		TOTAL_SCRIPTURES
+	} from '#lib/data/scriptures.ts';
+	import type { Scripture } from '#lib/data/types.ts';
+	import StoreButtons from '#lib/components/brand/StoreButtons.svelte';
+	import { cn, tv } from '#lib/utils.ts';
+
+	let { placement }: { placement: string } = $props();
 
 	const QUESTION_COUNT = 5;
 	const CHOICE_COUNT = 4;
@@ -396,7 +402,7 @@
 				{/if}
 
 				<div class="mt-10 flex flex-col gap-3">
-					<StoreButtons size="default" showComingSoon />
+					<StoreButtons size="default" showComingSoon {placement} />
 					<p class="text-body-sm text-on-surface-variant">
 						The path forward is the app. No "play again" — go master it for real.
 					</p>

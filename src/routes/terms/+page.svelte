@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { SITE_NAME, SITE_URL, CONTACT_EMAIL } from '$lib/config/site';
+	import { SITE_NAME, SITE_URL, CONTACT_EMAIL } from '#lib/config/site.ts';
 
-	const lastUpdated = 'June 10, 2026';
+	const lastUpdated = 'December 1, 2026';
 	const pageTitle = `Terms of Use — ${SITE_NAME}`;
 	const canonical = `${SITE_URL}/terms`;
 </script>
@@ -149,9 +149,9 @@
 		permission.
 	</p>
 	<p class="mb-6 font-serif text-[1.125rem] leading-[1.75] text-on-surface">
-		The doctrinal mastery scriptures themselves are public domain or used under appropriate
-		permissions from The Church of Jesus Christ of Latter-day Saints. We are grateful for the
-		scriptures and make no claim to them.
+		Scripture text is from public-domain editions. Seminary Sidekick is an independent study
+		tool and is not affiliated with, endorsed by, or sponsored by The Church of Jesus Christ of
+		Latter-day Saints.
 	</p>
 
 	<!-- Prohibited conduct -->

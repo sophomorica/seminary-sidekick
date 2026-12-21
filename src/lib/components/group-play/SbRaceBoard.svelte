@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { Clock3, LoaderCircle } from 'lucide-svelte';
-	import type { Scripture } from '$lib/data/types';
-	import { cn } from '$lib/utils';
+	import type { Scripture } from '#lib/data/types.ts';
+	import { cn } from '#lib/utils.ts';
 	import {
 		buildRaceChunks,
 		DNF_MISTAKE_COUNT,

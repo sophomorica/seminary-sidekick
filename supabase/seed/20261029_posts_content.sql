@@ -15,7 +15,7 @@ values
 		$post$news$post$,
 		$post$1.0.8 is live on iPhone and Android$post$,
 		$post$Group Scripture Builder host setup, volume facets, and a quieter Delete All.$post$,
-		$post$1.0.8 is out on the [App Store](https://apps.apple.com/us/app/seminary-sidekick/id6780003239) and [Google Play](https://play.google.com/store/apps/details?id=com.seminarysidekick.app).
+		$post$1.0.8 is out on the [App Store](https://apps.apple.com/us/app/seminary-sidekick/id6780003239?utm_source=sidekick&utm_medium=news&utm_campaign=get-the-app&utm_content=ios&ct=news) and [Google Play](https://play.google.com/store/apps/details?id=com.seminarysidekick.app&referrer=utm_source%3Dsidekick%26utm_medium%3Dnews%26utm_campaign%3Dget-the-app%26utm_content%3Dandroid).
 
 Group Scripture Builder host setup is one scripture (no set-size / play-mode chips). The host picker facets by volume (OT / NT / BoM / D&C). Delete All / New conversation no longer lets an in-flight Sidekick chat reply rewrite wiped history.
 
@@ -73,7 +73,7 @@ Class Play is still a short seminary warmup: students join with a four-letter co
 
 Free to start. Premium is $4.99 a month or $34.99 a year. No ads.
 
-[Get the app](https://seminarysidekick.com) · [App Store](https://apps.apple.com/us/app/seminary-sidekick/id6780003239) · [Google Play](https://play.google.com/store/apps/details?id=com.seminarysidekick.app)$post$,
+[Get the app](https://seminarysidekick.com) · [App Store](https://apps.apple.com/us/app/seminary-sidekick/id6780003239?utm_source=sidekick&utm_medium=news&utm_campaign=get-the-app&utm_content=ios&ct=news) · [Google Play](https://play.google.com/store/apps/details?id=com.seminarysidekick.app&referrer=utm_source%3Dsidekick%26utm_medium%3Dnews%26utm_campaign%3Dget-the-app%26utm_content%3Dandroid)$post$,
 		null,
 		timestamptz $post$2026-09-21 12:00:00-04$post$,
 		'published'
@@ -83,7 +83,7 @@ Free to start. Premium is $4.99 a month or $34.99 a year. No ads.
 		$post$news$post$,
 		$post$A warmup, not extra homework$post$,
 		$post$Class Play is a short seminary warmup. Students join with a code or QR. The rest of the app is still Study, Build, Prove, Master.$post$,
-		$post$Seminary Sidekick is a free-to-start app for mastering all 100 doctrinal mastery scriptures on iPhone and Android, on the [App Store](https://apps.apple.com/us/app/seminary-sidekick/id6780003239) and [Google Play](https://play.google.com/store/apps/details?id=com.seminarysidekick.app).
+		$post$Seminary Sidekick is a free-to-start app for mastering all 100 doctrinal mastery scriptures on iPhone and Android, on the [App Store](https://apps.apple.com/us/app/seminary-sidekick/id6780003239?utm_source=sidekick&utm_medium=news&utm_campaign=get-the-app&utm_content=ios&ct=news) and [Google Play](https://play.google.com/store/apps/details?id=com.seminarysidekick.app&referrer=utm_source%3Dsidekick%26utm_medium%3Dnews%26utm_campaign%3Dget-the-app%26utm_content%3Dandroid).
 
 In the first weeks of seminary, the useful move is a short Class Play warmup: students join with a four-letter code or a QR scan, then run Quick Quiz or a Scripture Builder race.
 
@@ -145,7 +145,7 @@ Flashcards are free practice. They help recognition; they do not gate mastery. T
 
 Free to start. Premium is $4.99 a month or $34.99 a year. No ads.
 
-[Get the app](https://seminarysidekick.com) · [App Store](https://apps.apple.com/us/app/seminary-sidekick/id6780003239) · [Google Play](https://play.google.com/store/apps/details?id=com.seminarysidekick.app)$post$,
+[Get the app](https://seminarysidekick.com) · [App Store](https://apps.apple.com/us/app/seminary-sidekick/id6780003239?utm_source=sidekick&utm_medium=news&utm_campaign=get-the-app&utm_content=ios&ct=news) · [Google Play](https://play.google.com/store/apps/details?id=com.seminarysidekick.app&referrer=utm_source%3Dsidekick%26utm_medium%3Dnews%26utm_campaign%3Dget-the-app%26utm_content%3Dandroid)$post$,
 		null,
 		timestamptz $post$2026-09-14 12:00:00-04$post$,
 		'published'

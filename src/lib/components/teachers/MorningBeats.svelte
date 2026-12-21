@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { Button } from '$lib/components/ui/button';
-	import type { Grabber, MorningBeat } from '$lib/teachers/mixer';
+	import { Button } from '#lib/components/ui/button/index.ts';
+	import type { Grabber, MorningBeat } from '#lib/teachers/mixer.ts';
 
 	let {
 		grabber,

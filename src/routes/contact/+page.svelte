@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { CONTACT_EMAIL } from '$lib/config/site';
+	import { CONTACT_EMAIL } from '#lib/config/site.ts';
 </script>
 
 <svelte:head>

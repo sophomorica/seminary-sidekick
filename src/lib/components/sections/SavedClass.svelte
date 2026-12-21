@@ -12,10 +12,10 @@
   Used on /for-teachers (#saved-class). Homepage + strip link here.
 -->
 <script lang="ts">
-	import { Button } from '$lib/components/ui/button';
-	import StoreButtons from '$lib/components/brand/StoreButtons.svelte';
+	import { Button } from '#lib/components/ui/button/index.ts';
+	import StoreButtons from '#lib/components/brand/StoreButtons.svelte';
 	import { Bookmark, CircleCheck, ListPlus, QrCode, RotateCcw } from 'lucide-svelte';
-	import { reveal } from '$lib/actions';
+	import { reveal } from '#lib/actions/index.ts';
 
 	type Step = {
 		title: string;
@@ -128,7 +128,7 @@
 			</p>
 
 			<div class="mt-10 flex flex-col items-start gap-4">
-				<StoreButtons />
+				<StoreButtons placement="saved-class" />
 				<Button href="#class-play" variant="outlined">Back to Class Play</Button>
 			</div>
 		</div>

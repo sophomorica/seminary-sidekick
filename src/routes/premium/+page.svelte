@@ -35,11 +35,11 @@
 		ArrowRight
 	} from 'lucide-svelte';
 
-	import { Button } from '$lib/components/ui/button';
-	import StoreButtons from '$lib/components/brand/StoreButtons.svelte';
-	import PremiumFeature from '$lib/components/premium/PremiumFeature.svelte';
-	import SampleOutput from '$lib/components/premium/SampleOutput.svelte';
-	import { SITE_NAME, SITE_URL } from '$lib/config/site';
+	import { Button } from '#lib/components/ui/button/index.ts';
+	import StoreButtons from '#lib/components/brand/StoreButtons.svelte';
+	import PremiumFeature from '#lib/components/premium/PremiumFeature.svelte';
+	import SampleOutput from '#lib/components/premium/SampleOutput.svelte';
+	import { SITE_NAME, SITE_URL } from '#lib/config/site.ts';
 
 	const pageTitle = `Seminary Sidekick AI — Premium`;
 	const pageDescription =
@@ -124,7 +124,7 @@
 			</p>
 
 			<div class="mt-10 flex flex-wrap items-center justify-center gap-3">
-				<StoreButtons size="default" showComingSoon />
+				<StoreButtons size="default" showComingSoon placement="premium" />
 			</div>
 
 			<p class="mt-6 text-body-sm text-on-tertiary-container/75">
@@ -288,7 +288,7 @@
 			</p>
 
 			<div class="mt-10 flex flex-wrap items-center justify-center gap-3">
-				<StoreButtons size="default" showComingSoon />
+				<StoreButtons size="default" showComingSoon placement="premium-final" />
 				<Button href="/apps/scripture-mastery" variant="outlined">
 					Read about the app
 					<ArrowRight aria-hidden="true" />

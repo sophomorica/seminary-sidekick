@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { onDestroy, onMount } from 'svelte';
-	import { track } from '$lib/analytics/plausible';
-	import Logo from '$lib/components/brand/Logo.svelte';
+	import { track } from '#lib/analytics/plausible.ts';
+	import Logo from '#lib/components/brand/Logo.svelte';
 	import GroupPlayPhaseRouter from './GroupPlayPhaseRouter.svelte';
 	import JoinForm from './JoinForm.svelte';
 	import KickRemoved from './KickRemoved.svelte';
@@ -19,7 +19,7 @@
 		type JoinRoomResult,
 		type RoomJoinInfo,
 		type RoomJoinSeat
-	} from '$lib/services/groupPlay';
+	} from '#lib/services/groupPlay.ts';
 
 	type Props = {
 		initialCode?: string;

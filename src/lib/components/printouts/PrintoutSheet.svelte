@@ -4,7 +4,7 @@
 		groupLetters,
 		type GroupLetter,
 		type PrintoutSheet
-	} from '$lib/scripture-builder/printoutSheet';
+	} from '#lib/scripture-builder/printoutSheet.ts';
 
 	let {
 		sheet,

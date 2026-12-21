@@ -13,9 +13,9 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 import { marked } from 'marked';
-import { SUPABASE_ANON_KEY, SUPABASE_URL } from '$lib/config/supabase';
-import type { GuidePage, NewsArticle, NewsCard, PostKind } from '$lib/content/post';
-import { VISIBLE_POSTS_SQL } from '$lib/content/visiblePostsSql';
+import { SUPABASE_ANON_KEY, SUPABASE_URL } from '#lib/config/supabase.ts';
+import type { GuidePage, NewsArticle, NewsCard, PostKind } from '#lib/content/post.ts';
+import { VISIBLE_POSTS_SQL } from '#lib/content/visiblePostsSql.ts';
 
 const TIME_ZONE = 'America/New_York';
 

@@ -1,6 +1,6 @@
-import { SITE_NAME, SITE_URL, CONTACT_EMAIL } from '$lib/config/site';
-import { contentCache } from '$lib/server/contentCache';
-import { listNews } from '$lib/server/posts';
+import { SITE_NAME, SITE_URL, CONTACT_EMAIL } from '#lib/config/site.ts';
+import { contentCache } from '#lib/server/contentCache.ts';
+import { listNews } from '#lib/server/posts.ts';
 
 function escapeXml(str: string): string {
 	return str

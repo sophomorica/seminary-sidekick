@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { SITE_URL } from '$lib/config/site';
-	import { DOCTRINAL_MASTERY_GUIDE } from '$lib/config/guides';
+	import { SITE_URL } from '#lib/config/site.ts';
+	import { DOCTRINAL_MASTERY_GUIDE } from '#lib/config/guides.ts';
 
 	let { data } = $props();
 	const canonical = `${SITE_URL}${DOCTRINAL_MASTERY_GUIDE.path}`;

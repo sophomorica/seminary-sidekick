@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { SITE_NAME, SITE_URL } from '$lib/config/site';
+	import { SITE_NAME, SITE_URL } from '#lib/config/site.ts';
 
 	let { data } = $props();
 	const post = $derived(data.post);

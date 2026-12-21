@@ -9,9 +9,9 @@
 
 import type { Actions, PageServerLoad } from './$types';
 import { fail } from '@sveltejs/kit';
-import { joinClassPlayWaitlist } from '$lib/server/waitlist';
-import { contentCache } from '$lib/server/contentCache';
-import { listNews } from '$lib/server/posts';
+import { joinClassPlayWaitlist } from '#lib/server/waitlist.ts';
+import { contentCache } from '#lib/server/contentCache.ts';
+import { listNews } from '#lib/server/posts.ts';
 
 /** The 3 newest published news posts for NewsPreview. */
 export const load: PageServerLoad = async ({ setHeaders }) => {

@@ -18,8 +18,8 @@
   config — no per-page swaps required when those change.
 -->
 <script lang="ts">
-	import { SITE_NAME, SITE_URL } from '$lib/config/site';
-	import AppCard from '$lib/components/apps/AppCard.svelte';
+	import { SITE_NAME, SITE_URL } from '#lib/config/site.ts';
+	import AppCard from '#lib/components/apps/AppCard.svelte';
 	import { BookOpen, Sparkles } from 'lucide-svelte';
 
 	const pageTitle = `The Seminary Sidekick Suite — ${SITE_NAME}`;

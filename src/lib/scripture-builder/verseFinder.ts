@@ -3,8 +3,8 @@
  * Matches reference, name, key phrase, volume, and keywords in the verse text.
  */
 
-import { getScripture } from '$lib/data/scriptures';
-import { BOOK_META, type Scripture, type ScriptureBook } from '$lib/data/types';
+import { getScripture } from '#lib/data/scriptures.ts';
+import { BOOK_META, type Scripture, type ScriptureBook } from '#lib/data/types.ts';
 import { PRINTOUT_VERSES } from './printouts';
 
 export type FinderHit = {

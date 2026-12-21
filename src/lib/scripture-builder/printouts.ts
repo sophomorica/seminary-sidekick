@@ -1,12 +1,12 @@
 /**
  * Teacher printout catalog — every doctrinal-mastery verse in the app bank.
  *
- * Verses come from `$lib/data/scriptures` (the Flutter DM port). Do not
+ * Verses come from `#lib/data/scriptures.ts` (the Flutter DM port). Do not
  * invent wording. Do not pull Facebook/catalog copy.
  */
 
-import { ALL_SCRIPTURES, getScripture } from '$lib/data/scriptures';
-import { BOOK_META, BOOK_ORDER, type Scripture, type ScriptureBook } from '$lib/data/types';
+import { ALL_SCRIPTURES, getScripture } from '#lib/data/scriptures.ts';
+import { BOOK_META, BOOK_ORDER, type Scripture, type ScriptureBook } from '#lib/data/types.ts';
 import { buildTargetChunks, type TapDifficulty } from './chunking';
 
 export const PRINTOUT_LEVELS = ['beginner', 'intermediate', 'advanced'] as const;
@@ -75,7 +75,7 @@ export function resolvePrintoutSlug(slug: string | null | undefined): string {
 	return DEFAULT_PRINTOUT_SLUG;
 }
 
-export function printoutSlugFromSearch(searchParams: URLSearchParams): string {
+export function printoutSlugFromSearch(searchParams: Pick<URLSearchParams, 'get'>): string {
 	return resolvePrintoutSlug(searchParams.get(PRINTOUT_VERSE_PARAM));
 }
 

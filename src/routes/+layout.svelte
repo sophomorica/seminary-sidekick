@@ -3,11 +3,11 @@
 	import { fade } from 'svelte/transition';
 	import { MediaQuery } from 'svelte/reactivity';
 	import { page } from '$app/state';
-	import SkipLink from '$lib/components/layout/SkipLink.svelte';
-	import AppNav from '$lib/components/layout/AppNav.svelte';
-	import AppFooter from '$lib/components/layout/AppFooter.svelte';
-	import { isPrintSheetPath } from '$lib/scripture-builder/printouts';
-	import { isGrabberPrintPath } from '$lib/teachers/mixer';
+	import SkipLink from '#lib/components/layout/SkipLink.svelte';
+	import AppNav from '#lib/components/layout/AppNav.svelte';
+	import AppFooter from '#lib/components/layout/AppFooter.svelte';
+	import { isPrintSheetPath } from '#lib/scripture-builder/printouts.ts';
+	import { isGrabberPrintPath } from '#lib/teachers/mixer.ts';
 
 	let { children } = $props();
 	const isJoinRoute = $derived(

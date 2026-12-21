@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { NewsCard } from '$lib/content/post';
+	import type { NewsCard } from '#lib/content/post.ts';
 
 	let { post }: { post: NewsCard } = $props();
 </script>

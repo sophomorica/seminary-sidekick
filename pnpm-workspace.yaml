@@ -1,2 +1,6 @@
 allowBuilds:
   esbuild: true
+minimumReleaseAgeExclude:
+  - tar@8.1.6
+overrides:
+  tar: 8.1.6

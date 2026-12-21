@@ -18,9 +18,9 @@
 -->
 
 <script lang="ts">
-	import { Button } from '$lib/components/ui/button';
+	import { Button } from '#lib/components/ui/button/index.ts';
 	import { ArrowRight } from 'lucide-svelte';
-	import { reveal } from '$lib/actions';
+	import { reveal } from '#lib/actions/index.ts';
 </script>
 
 <section class="bg-surface-container py-12 md:py-16" aria-labelledby="for-teachers-strip-headline">

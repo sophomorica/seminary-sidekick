@@ -93,7 +93,9 @@ test.describe('/teachers/printouts', () => {
 
 		const search = page.getByRole('searchbox', { name: /find a scripture/i });
 		await search.fill('joy');
-		await expect(page.getByText(/5 of 100 verses/)).toBeVisible();
+		// Substring match (so "enjoy" counts). Four hits after D&C 138's
+		// corrected text no longer includes "fulness of joy".
+		await expect(page.getByText(/4 of 100 verses/)).toBeVisible();
 		const joy = page.locator(`[data-verse-slug="${JOY_SLUG}"]`);
 		await expect(joy).toHaveCount(1);
 		await joy.click();

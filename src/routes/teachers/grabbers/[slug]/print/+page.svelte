@@ -2,9 +2,9 @@
   Print-ready US Letter sheet. Nav/footer hide via isGrabberPrintPath.
 -->
 <script lang="ts">
-	import GrabberPrintSheet from '$lib/components/teachers/GrabberPrintSheet.svelte';
-	import PrintToolbar from '$lib/components/teachers/PrintToolbar.svelte';
-	import { SITE_NAME, SITE_URL } from '$lib/config/site';
+	import GrabberPrintSheet from '#lib/components/teachers/GrabberPrintSheet.svelte';
+	import PrintToolbar from '#lib/components/teachers/PrintToolbar.svelte';
+	import { SITE_NAME, SITE_URL } from '#lib/config/site.ts';
 
 	let { data } = $props();
 

@@ -4,7 +4,7 @@ import {
 	type RealtimeChannel,
 	type SupabaseClient
 } from '@supabase/supabase-js';
-import { SUPABASE_ANON_KEY, SUPABASE_URL } from '$lib/config/supabase';
+import { SUPABASE_ANON_KEY, SUPABASE_URL } from '#lib/config/supabase.ts';
 
 export const ROOM_CODE_ALPHABET = 'ACDEFGHJKLMNPQRTUVWXYZ23456789';
 export const ROOM_CODE_LENGTH = 4;

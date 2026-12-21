@@ -3,8 +3,8 @@
   Styled like the site pill tabs. No Saved tab (no accounts).
 -->
 <script lang="ts">
-	import { MIXER_VIEWS, type MixerView } from '$lib/teachers/mixer';
-	import { cn } from '$lib/utils';
+	import { MIXER_VIEWS, type MixerView } from '#lib/teachers/mixer.ts';
+	import { cn } from '#lib/utils.ts';
 
 	let { view }: { view: MixerView } = $props();
 </script>

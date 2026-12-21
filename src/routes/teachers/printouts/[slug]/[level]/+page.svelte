@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { track } from '$lib/analytics/plausible';
-	import PrintoutSheet from '$lib/components/printouts/PrintoutSheet.svelte';
-	import { Button } from '$lib/components/ui/button';
-	import { SITE_NAME, SITE_URL } from '$lib/config/site';
-	import { printoutLibraryPath, printoutSheetPath } from '$lib/scripture-builder/printouts';
-	import { GROUP_LIMIT, groupLetters } from '$lib/scripture-builder/printoutSheet';
+	import { track } from '#lib/analytics/plausible.ts';
+	import PrintoutSheet from '#lib/components/printouts/PrintoutSheet.svelte';
+	import { Button } from '#lib/components/ui/button/index.ts';
+	import { SITE_NAME, SITE_URL } from '#lib/config/site.ts';
+	import { printoutLibraryPath, printoutSheetPath } from '#lib/scripture-builder/printouts.ts';
+	import { GROUP_LIMIT, groupLetters } from '#lib/scripture-builder/printoutSheet.ts';
 	import { ArrowLeft, Minus, Plus, Printer } from 'lucide-svelte';
 
 	let { data } = $props();

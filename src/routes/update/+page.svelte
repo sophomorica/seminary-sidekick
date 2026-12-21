@@ -4,8 +4,8 @@
   Shows both store links. Not in the sitemap; noindex.
 -->
 <script lang="ts">
-	import { SITE_NAME } from '$lib/config/site';
-	import StoreButtons from '$lib/components/brand/StoreButtons.svelte';
+	import { SITE_NAME } from '#lib/config/site.ts';
+	import StoreButtons from '#lib/components/brand/StoreButtons.svelte';
 </script>
 
 <svelte:head>
@@ -23,6 +23,6 @@
 		<p class="mt-4 text-lg text-on-surface-variant">
 			Open your app store to update to the newest version.
 		</p>
-		<StoreButtons size="lg" class="mt-8 justify-center" />
+		<StoreButtons size="lg" class="mt-8 justify-center" placement="update" />
 	</div>
 </section>

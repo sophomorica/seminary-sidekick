@@ -1,4 +1,4 @@
-import { getNews } from '$lib/server/posts';
+import { getNews } from '#lib/server/posts.ts';
 import type { PageServerLoad } from './$types';
 
 export const prerender = false;

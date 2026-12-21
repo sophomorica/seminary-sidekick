@@ -1,6 +1,4 @@
-import * as publicEnv from '$env/static/public';
+import { PUBLIC_SUPABASE_ANON_KEY, PUBLIC_SUPABASE_URL } from '$app/env/public';
 
-const env = publicEnv as Record<string, string | undefined>;
-
-export const SUPABASE_URL = env.PUBLIC_SUPABASE_URL ?? '';
-export const SUPABASE_ANON_KEY = env.PUBLIC_SUPABASE_ANON_KEY ?? '';
+export const SUPABASE_URL = PUBLIC_SUPABASE_URL;
+export const SUPABASE_ANON_KEY = PUBLIC_SUPABASE_ANON_KEY;

@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { SITE_NAME } from '$lib/config/site';
+	import { SITE_NAME } from '#lib/config/site.ts';
 
 	let {
 		title,

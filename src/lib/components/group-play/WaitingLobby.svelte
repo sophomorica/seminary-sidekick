@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Crown, LoaderCircle, Users } from 'lucide-svelte';
-	import type { GroupPlayPlayer, GroupPlayRoom } from '$lib/services/groupPlay';
+	import type { GroupPlayPlayer, GroupPlayRoom } from '#lib/services/groupPlay.ts';
 
 	type Props = {
 		room: GroupPlayRoom;

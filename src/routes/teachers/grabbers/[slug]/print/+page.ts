@@ -1,5 +1,5 @@
 import { error } from '@sveltejs/kit';
-import { PRINTABLE_GRABBERS, getGrabber } from '$lib/teachers/mixer';
+import { PRINTABLE_GRABBERS, getGrabber } from '#lib/teachers/mixer.ts';
 import type { EntryGenerator, PageLoad } from './$types';
 
 export const prerender = true;

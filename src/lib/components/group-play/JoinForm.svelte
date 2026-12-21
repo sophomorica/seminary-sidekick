@@ -5,7 +5,7 @@
 		ROOM_CODE_LENGTH,
 		type RoomJoinInfo,
 		type RoomJoinSeat
-	} from '$lib/services/groupPlay';
+	} from '#lib/services/groupPlay.ts';
 
 	type Props = {
 		initialCode?: string;

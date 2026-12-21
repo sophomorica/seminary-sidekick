@@ -1,4 +1,4 @@
-import type { Scripture } from '$lib/data/types';
+import type { Scripture } from '#lib/data/types.ts';
 import { advancedHintText } from './advancedHints';
 import type { TapDifficulty } from './chunking';
 import { LEVEL_COPY, scrambledTilesFor, type PrintoutLevel } from './printouts';

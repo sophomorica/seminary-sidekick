@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { track } from '$lib/analytics/plausible';
-	import PrintoutSheet from '$lib/components/printouts/PrintoutSheet.svelte';
-	import { Button } from '$lib/components/ui/button';
-	import { LEVEL_COPY, printoutSheetPath } from '$lib/scripture-builder/printouts';
-	import type { PrintoutSheet as Sheet } from '$lib/scripture-builder/printoutSheet';
+	import { track } from '#lib/analytics/plausible.ts';
+	import PrintoutSheet from '#lib/components/printouts/PrintoutSheet.svelte';
+	import { Button } from '#lib/components/ui/button/index.ts';
+	import { LEVEL_COPY, printoutSheetPath } from '#lib/scripture-builder/printouts.ts';
+	import type { PrintoutSheet as Sheet } from '#lib/scripture-builder/printoutSheet.ts';
 	import { Printer } from 'lucide-svelte';
 
 	let { slug, sheet }: { slug: string; sheet: Sheet } = $props();

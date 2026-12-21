@@ -58,11 +58,11 @@ to the freshly-installed primitive's Tailwind classes.
 ## Component conventions
 
 - Each component lives in its own folder (e.g., `button/`).
-- The folder exports via `index.ts` so consumers `import { Button } from '$lib/components/ui/button'`.
+- The folder exports via `index.ts` so consumers `import { Button } from '#lib/components/ui/button/index.ts'`.
 - Multi-part components (Card, Dialog, DropdownMenu) export each part as both a namespaced
   short name (`Header`) and a fully-qualified one (`CardHeader`).
 - All variant logic uses `tailwind-variants` (`tv()`).
-- All class merging uses `cn()` from `$lib/utils`.
-- Type helpers `WithoutChildrenOrChild` and `WithElementRef` also live in `$lib/utils`.
+- All class merging uses `cn()` from `#lib/utils.ts`.
+- Type helpers `WithoutChildrenOrChild` and `WithElementRef` also live in `#lib/utils.ts`.
 - Props use Svelte 5 runes (`$props()`, `$bindable()`).
-- Imports use the `$lib/utils.js` form (with `.js`) where shadcn-svelte's scaffold produces them; both `$lib/utils` and `$lib/utils.js` resolve to the same module under TypeScript's bundler resolution.
+- Imports use the `#lib/utils.js` form (with `.js`) where shadcn-svelte's scaffold produces them; both `#lib/utils.ts` and `#lib/utils.js` resolve to the same module under TypeScript's bundler resolution.
