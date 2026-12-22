@@ -220,6 +220,31 @@ test.describe('Supabase posts', () => {
 		expect(res?.status()).toBe(404);
 	});
 
+	test("the old parent's guide news URL redirects permanently to /doctrinal-mastery", async ({
+		request,
+		page
+	}) => {
+		const res = await request.get('/news/doctrinal-mastery-a-parents-guide', {
+			maxRedirects: 0
+		});
+		expect(res.status()).toBe(301);
+		expect(res.headers()['location']).toBe('/doctrinal-mastery');
+
+		const landed = await page.goto('/news/doctrinal-mastery-a-parents-guide');
+		expect(landed?.status()).toBe(200);
+		expect(new URL(page.url()).pathname).toBe('/doctrinal-mastery');
+
+		const article = page.locator('article');
+		await expect(article.getByRole('link', { name: 'App Store' })).toHaveAttribute(
+			'href',
+			'https://apps.apple.com/us/app/seminary-sidekick/id6780003239?utm_source=narrowroadstudios&utm_medium=web&utm_campaign=doctrinal-mastery&ct=doctrinal-mastery'
+		);
+		await expect(article.getByRole('link', { name: 'Google Play' })).toHaveAttribute(
+			'href',
+			'https://play.google.com/store/apps/details?id=com.seminarysidekick.app&referrer=utm_source%3Dnarrowroadstudios%26utm_medium%3Dweb%26utm_campaign%3Ddoctrinal-mastery'
+		);
+	});
+
 	test('RSS and sitemap include the live row', async ({ request }) => {
 		const rss = await (await request.get('/news/rss.xml')).text();
 		expect(rss).toContain(`/news/${REMOTE_LIVE.slug}`);
