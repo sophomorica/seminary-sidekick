@@ -59,7 +59,14 @@ export default defineConfig({
 			timeout: 180_000,
 			stdout: 'pipe',
 			stderr: 'pipe',
-			env: mockSupabaseEnv
+			env: {
+				...mockSupabaseEnv,
+				// Posts come from a local PGLite database loaded with the repo seed.
+				// POSTS_LOCAL keeps posts off any real DATABASE_URL or Supabase project.
+				// The mock still serves teaching_ideas for /teach.
+				POSTS_LOCAL: '1',
+				POSTS_E2E_FIXTURES: '1'
+			}
 		}
 	],
 

@@ -8,12 +8,21 @@ import { STUDIO_CREDIT } from '../src/lib/config/site';
 import { ANDROID_URL, IOS_URL } from '../src/lib/config/store';
 import { STORE_CAMPAIGN, tagDoctrinalGuideStoreLinks, withPromo } from '../src/lib/utils/promo';
 
-const NEWS_POSTS = [
-	'src/content/news/1-0-8-ios-and-android.svx',
-	'src/content/news/flashcards-for-key-phrases.svx',
-	'src/content/news/class-play-steadier-on-iphone-1-0-11.svx',
-	'src/content/news/class-play-warmup-not-homework.svx'
+const NEWS_SEED = 'supabase/seed/20261029_posts_content.sql';
+const NEWS_SLUGS = [
+	'1-0-8-ios-and-android',
+	'flashcards-for-key-phrases',
+	'class-play-steadier-on-iphone-1-0-11',
+	'class-play-warmup-not-homework'
 ];
+
+/** Body of one seeded post: from its slug row to the start of the next row. */
+function seededBody(seed: string, slug: string) {
+	const start = seed.indexOf('$post$' + slug + '$post$,');
+	expect(start, slug).toBeGreaterThan(-1);
+	const next = seed.indexOf('\n\t(\n', start);
+	return seed.slice(start, next === -1 ? undefined : next);
+}
 
 function storeLink(store: 'ios' | 'android', medium: string) {
 	return withPromo({
@@ -93,12 +102,13 @@ test.describe('withPromo', () => {
 		const ios = storeLink('ios', 'news');
 		const android = storeLink('android', 'news');
 
-		for (const file of NEWS_POSTS) {
-			const text = readFileSync(file, 'utf8');
-			expect(text, file).toContain(`](${ios})`);
-			expect(text, file).toContain(`](${android})`);
-			expect(text, file).not.toContain(`](${IOS_URL})`);
-			expect(text, file).not.toContain(`](${ANDROID_URL})`);
+		const seed = readFileSync(NEWS_SEED, 'utf8');
+		for (const slug of NEWS_SLUGS) {
+			const text = seededBody(seed, slug);
+			expect(text, slug).toContain('](' + ios + ')');
+			expect(text, slug).toContain('](' + android + ')');
+			expect(text, slug).not.toContain('](' + IOS_URL + ')');
+			expect(text, slug).not.toContain('](' + ANDROID_URL + ')');
 		}
 	});
 });
