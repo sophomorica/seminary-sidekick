@@ -43,11 +43,11 @@ importers:
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.16.0(jiti@2.7.0))
       '@fontsource-variable/inter':
-        specifier: ^5.3.1
-        version: 5.3.1
+        specifier: ^6.0.1
+        version: 6.0.1
       '@fontsource/merriweather':
-        specifier: ^5.3.1
-        version: 5.3.1
+        specifier: ^6.0.1
+        version: 6.0.1
       '@internationalized/date':
         specifier: ^3.12.4
         version: 3.12.4
@@ -348,11 +348,11 @@ packages:
   '@floating-ui/utils@0.2.12':
     resolution: {integrity: sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==}
 
-  '@fontsource-variable/inter@5.3.1':
-    resolution: {integrity: sha512-McJ04rv2/XRd98ijTMKdCTKTDn3DLEiKQ3ZwZ2/DZ+SZPLDVyBkmECYEOV322SwIljiiUzis+IZ6NxZ7+bUPQQ==}
+  '@fontsource-variable/inter@6.0.1':
+    resolution: {integrity: sha512-VFakf7imBMTVCdtuReS2pq/Bg7oD+aN6iEl50LgA9Xtw8+IiI94JDRfTNhzbtSrOB5a30GddSB0xLOxqvaa8Hw==}
 
-  '@fontsource/merriweather@5.3.1':
-    resolution: {integrity: sha512-pdgsIA85WYDkEGRhnquVIo6xZ8VC0idOmvprCmy6mb1FTDEdsIxelaXG2jSf+EYrtiAr/Me6/Gz3fUFo6nYeTQ==}
+  '@fontsource/merriweather@6.0.1':
+    resolution: {integrity: sha512-NNy0s7H9wHWsoNu3ZopXPMY27wBMJsBQkg6+9zrZD5n0OYOGuQd/FLdKIFv7SPcOsDdqswgXfVZa0wEv2WHgXg==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -1815,9 +1815,9 @@ snapshots:
 
   '@floating-ui/utils@0.2.12': {}
 
-  '@fontsource-variable/inter@5.3.1': {}
+  '@fontsource-variable/inter@6.0.1': {}
 
-  '@fontsource/merriweather@5.3.1': {}
+  '@fontsource/merriweather@6.0.1': {}
 
   '@humanfs/core@0.19.2':
     dependencies:
